@@ -1,0 +1,15 @@
+
+{
+    "name": "lap2.2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "art.js",
+    "type": "module",
+    "scripts": {        
+        "test": "echo 'Error: no test specified' && exit 1",
+        "start": "nodemon art.js",
+        "dev": "node art.js"   
+    },
+    "author": "",
+    "license": "ISC"
+}

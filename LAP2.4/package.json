@@ -1,0 +1,15 @@
+{
+    "name": "lap2.2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "system.js",
+    "type": "module",
+    "scripts": {        
+        "test": "echo 'Error: no test specified' && exit 1",
+        "start": "node system.js",
+        "dev": "node system.js"   
+    },  
+    "author": "",
+    "license": "ISC"
+
+}
